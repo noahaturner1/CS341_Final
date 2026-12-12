@@ -14,7 +14,6 @@ import javax.swing.ImageIcon;
  * It owns the shared state (position, speed, facing, images, selection) and
  * delegates HOW it moves to two injected MovementStrategy objects:
  * one for its own behavior and one for when the user has selected it.
- * It knows nothing about Swing painting, keyboards, or timers.
  */
 public abstract class GameObject {
 
@@ -51,8 +50,7 @@ public abstract class GameObject {
 
 	/**
 	 * Loads an image from the project's images folder (working directory), falling back
-	 * to the classpath (e.g. a source folder named images). Fails loudly if not found,
-	 * because ImageIcon otherwise fails silently and the object is simply invisible.
+	 * to the classpath (e.g. a source folder named images). 
 	 */
 	private static Icon loadIcon(String fileName) {
 		ImageIcon icon = new ImageIcon("images/" + fileName);
