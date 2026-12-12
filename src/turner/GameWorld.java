@@ -6,7 +6,7 @@ import java.util.LinkedList;
 import java.util.List;
 
 /**
- * MODEL (facade). Owns every GameObject and the Selector, and exposes simple
+ * MODEL . Owns every GameObject and the Selector, and exposes simple
  * behavior-driven methods so the controller and view never touch the internals.
  */
 public class GameWorld {
@@ -19,7 +19,7 @@ public class GameWorld {
 		selector.syncSelection();
 	}
 
-	/** One game tick: every object moves (polymorphically) and updates its image. */
+	/** One game tick: every object moves and updates its image. */
 	public void update(Dimension bounds) {
 		for (GameObject object : gameObjects) {
 			object.move(bounds);
