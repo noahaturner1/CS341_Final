@@ -8,10 +8,7 @@ import java.util.HashMap;
 import java.util.Map;
 import javax.swing.Timer;
 
-/**
- * CONTROLLER. Turns time (the game-loop timer) and keyboard input into calls on
- * the model, then asks the view to repaint. It holds no game rules of its own.
- */
+
 public class GameController implements ActionListener, KeyListener {
 
 	private static final int TICK_MILLIS = 25;
@@ -34,7 +31,7 @@ public class GameController implements ActionListener, KeyListener {
 		this.gameLoopTimer = new Timer(TICK_MILLIS, this);
 
 		canvas.setFocusable(true);
-		canvas.setFocusTraversalKeysEnabled(false); // let us receive TAB
+		canvas.setFocusTraversalKeysEnabled(false); 
 		canvas.addKeyListener(this);
 	}
 
