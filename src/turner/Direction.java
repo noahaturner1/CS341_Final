@@ -2,7 +2,6 @@ package turner;
 
 /**
  * Shared direction constants plus small stateless helpers.
- * (Static members are allowed here: constants and pure utility functions only.)
  */
 public final class Direction {
 
